@@ -1,7 +1,7 @@
 basic.forever(function () {
     control.waitForEvent(0, 0)
-    music.play(music.stringPlayable("- - - - - - - - ", 120), music.PlaybackMode.UntilDone)
-    music.play(music.stringPlayable("- - - - - - - - ", 120), music.PlaybackMode.UntilDone)
+    music.play(music.stringPlayable("F A F D G B G B ", 120), music.PlaybackMode.UntilDone)
+    music.play(music.stringPlayable("C5 D G G C5 E A G ", 120), music.PlaybackMode.UntilDone)
     music.play(music.tonePlayable(262, music.beat(BeatFraction.Whole)), music.PlaybackMode.UntilDone)
     music.changeTempoBy(20)
     radio.sendNumber(29)
